@@ -1,0 +1,1 @@
+{"model":"seasonal_naive_conformal","note":"STUB hour-1 handoff — replaced by export_json.py","rows":[{"baseline_persist":200.0,"baseline_seasonal":180.0,"commodity":"tomatoes","date":"2026-10-15","market_id":"gujba_buni_yadi","p_t":200.0,"q10":150.0,"q50":190.0,"q90":260.0,"realized_next":210.0}]}

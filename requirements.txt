@@ -1,0 +1,8 @@
+# SpoilGuard Credit — Python pipeline
+pandas>=2.0
+numpy>=1.24
+pyarrow>=14
+scikit-learn>=1.3
+# LightGBM is optional and only kept if it beats seasonal-naive + conformal.
+# lightgbm>=4.0
+pytest>=8.0

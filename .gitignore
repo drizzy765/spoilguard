@@ -1,0 +1,31 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Data (large CSVs live in data/raw, fetched per README; keep git light)
+data/raw/*.csv
+data/raw/*.zip
+data/processed/*.csv
+models/*.pkl
+models/*.txt
+
+# Node / Next.js
+web/node_modules/
+web/.next/
+web/out/
+web/*.log
+
+# Notebooks
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+
+# Secrets — never commit service keys or tokens
+.env
+.env.*
+!.env.example
